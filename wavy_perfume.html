@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WAVY PERFUME | ويفي بيرفيوم - طموح كل رجل عصري</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cairo & Tajawal for Arabic, Cinzel & Montserrat for English Luxury Branding -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&family=Cinzel:wght@600;700;800&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#0A0A0C',
+                        charcoal: '#121216',
+                        cardDark: '#16161C',
+                        gold: {
+                            light: '#F3E5AB',
+                            DEFAULT: '#D4AF37',
+                            dark: '#AA8220',
+                        }
+                    },
+                    fontFamily: {
+                        arabic: ['Cairo', 'sans-serif'],
+                        luxury: ['Cinzel', 'serif'],
+                        modern: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #0A0A0C;
+            color: #F4F4F6;
+            font-family: 'Cairo', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A0A0C;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2A2A35;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+
+        /* Gold Metallic Text & Gradients */
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #AA8220 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .bg-gold-gradient {
+            background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #B58E26 100%);
+        }
+
+        .bg-gold-gradient:hover {
+            background: linear-gradient(135deg, #FFF2C2 0%, #E5C148 50%, #C79E32 100%);
+        }
+
+        /* Glassmorphism Cards */
+        .glass-card {
+            background: rgba(22, 22, 28, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(212, 175, 55, 0.14);
+            transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .glass-card:hover {
+            border-color: rgba(212, 175, 55, 0.48);
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.85), 0 0 25px -5px rgba(212, 175, 55, 0.18);
+        }
+
+        /* Interactive 3D NFC Card Styling */
+        .nfc-card-perspective {
+            perspective: 1200px;
+        }
+
+        .nfc-card-inner {
+            transition: transform 0.25s ease-out, box-shadow 0.3s ease;
+            transform-style: preserve-3d;
+            background: radial-gradient(circle at top right, #262630 0%, #0E0E12 70%);
+            border: 1px solid rgba(212, 175, 55, 0.45);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.9), 0 0 30px rgba(212, 175, 55, 0.15);
+        }
+
+        .nfc-shimmer {
+            background: linear-gradient(
+                115deg,
+                transparent 20%,
+                rgba(243, 229, 171, 0.12) 45%,
+                rgba(212, 175, 55, 0.22) 50%,
+                rgba(243, 229, 171, 0.12) 55%,
+                transparent 80%
+            );
+            background-size: 200% 100%;
+            animation: shimmerMove 4.5s infinite linear;
+        }
+
+        @keyframes shimmerMove {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+
+        /* Pulse Ring for NFC Wave */
+        @keyframes nfcPulse {
+            0% { transform: scale(0.95); opacity: 0.7; }
+            70% { transform: scale(1.35); opacity: 0; }
+            100% { transform: scale(1.35); opacity: 0; }
+        }
+
+        .nfc-wave-ring {
+            animation: nfcPulse 2.4s infinite cubic-bezier(0.24, 0, 0.38, 1);
+        }
+
+        /* Toast Animation */
+        @keyframes slideUpFade {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .toast-enter {
+            animation: slideUpFade 0.3s ease forwards;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-obsidian">
+
+    <!-- ==================== HEADER / NAVBAR ==================== -->
+    <header class="fixed top-0 inset-x-0 z-40 bg-obsidian/85 backdrop-blur-lg border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-gold-light via-gold to-gold-dark p-[1px] shadow-lg shadow-gold/20">
+                        <div class="w-full h-full bg-obsidian rounded-xl flex items-center justify-center">
+                            <span class="font-luxury font-bold text-xl text-gold-gradient tracking-wider">W</span>
+                        </div>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-luxury font-bold text-lg sm:text-xl tracking-widest text-white group-hover:text-gold transition">WAVY PERFUME</span>
+                        <span class="text-xs text-gold/90 font-semibold tracking-wide -mt-1">ويفي بيرفيوم • للرجال فقط</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-gray-300">
+                    <a href="#hero" class="hover:text-gold transition">الرئيسية</a>
+                    <a href="#nfc-experience" class="hover:text-gold transition flex items-center gap-1.5">
+                        <span>تكنولوجيا NFC</span>
+                        <span class="px-1.5 py-0.5 text-[10px] bg-gold/20 text-gold rounded-full border border-gold/30">جديد</span>
+                    </a>
+                    <a href="#store" class="hover:text-gold transition">المتجر الرجالي</a>
+                    <a href="#why-wavy" class="hover:text-gold transition">لماذا ويفي؟</a>
+                </nav>
+
+                <!-- Action Buttons (Cart & Direct WhatsApp) -->
+                <div class="flex items-center gap-3">
+                    <a href="https://wa.me/201032805848" target="_blank" rel="noopener noreferrer"
+                       class="hidden sm:flex items-center gap-2 px-3.5 py-2 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/20 transition text-xs font-bold">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>تواصل مباشر</span>
+                    </a>
+
+                    <!-- Cart Trigger -->
+                    <button onclick="toggleCart(true)" aria-label="سلة المشتريات"
+                            class="relative p-3 rounded-xl bg-cardDark border border-gold/30 hover:border-gold text-gold transition group">
+                        <i class="fa-solid fa-bag-shopping text-lg group-hover:scale-110 transition-transform"></i>
+                        <span id="cart-badge"
+                              class="absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-gold-gradient text-obsidian text-xs font-extrabold flex items-center justify-center shadow-md">
+                            0
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero" class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden">
+        <!-- Ambient Luxury Glows -->
+        <div class="absolute top-20 right-1/4 w-96 h-96 bg-gold/10 rounded-full blur-[130px] pointer-events-none"></div>
+        <div class="absolute bottom-10 left-10 w-80 h-80 bg-amber-600/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Right Text Content -->
+                <div class="lg:col-span-7 text-center lg:text-right space-y-6">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-gold/10 border border-gold/30 text-gold text-xs sm:text-sm font-bold">
+                        <i class="fa-solid fa-crown"></i>
+                        <span>عالم متكامل للرجل الطموح • MEN'S EXCLUSIVE LIFESTYLE</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight text-white">
+                        <span class="block font-luxury text-gold-gradient text-3xl sm:text-5xl tracking-wider mb-2">WAVY PERFUME</span>
+                        ويفي بيرفيوم.. عنوان الفخامة والهيبة العصرية
+                    </h1>
+
+                    <p class="text-gray-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        براند رجالي 100% صُمم ليعكس طموح كل شاب ورجل أعمال. نجمع لك بين <span class="text-gold font-semibold">العطور الرجالية الفاخرة</span> ذات الثبات الأسطوري، وأحدث <span class="text-gold font-semibold">كروت NFC الذكية</span> للأفراد والشركات وتقييمات جوجل، مع أرقى <span class="text-gold font-semibold">الساعات الكلاسيكية، النظارات، والمحافظ</span>.
+                    </p>
+
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#store"
+                           class="px-8 py-4 rounded-2xl bg-gold-gradient text-obsidian font-extrabold text-base shadow-xl shadow-gold/20 hover:scale-[1.02] transition flex items-center gap-2.5">
+                            <span>استكشف التشكيلة الرجالية</span>
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </a>
+                        <a href="#nfc-experience"
+                           class="px-7 py-4 rounded-2xl bg-cardDark border border-white/15 hover:border-gold/50 text-white font-bold text-base transition flex items-center gap-2.5">
+                            <i class="fa-solid fa-wifi rotate-90 text-gold"></i>
+                            <span>جرّب كروت NFC الذكية</span>
+                        </a>
+                    </div>
+
+                    <!-- Brand Key Metrics -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-black text-gold">+24h</div>
+                            <div class="text-xs text-gray-400">ثبات وفوحان العطور</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-black text-gold">NFC</div>
+                            <div class="text-xs text-gray-400">كروت ذكية بدون تطبيق</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-black text-gold">100%</div>
+                            <div class="text-xs text-gray-400">تخصص رجالي متكامل</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Left Visual Showcase (Luxury Perfume + Smart NFC Composition) -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-md">
+                        <!-- Decorative Frame -->
+                        <div class="glass-card rounded-3xl p-6 sm:p-8 relative overflow-hidden border-gold/30">
+                            <div class="absolute -top-12 -left-12 w-40 h-40 bg-gold/15 rounded-full blur-2xl"></div>
+                            
+                            <!-- Custom SVG Luxury Bottle + NFC Emblem -->
+                            <div class="relative flex flex-col items-center justify-center py-4">
+                                <svg viewBox="0 0 320 340" class="w-64 sm:w-72 h-auto drop-shadow-[0_20px_35px_rgba(212,175,55,0.28)]">
+                                    <defs>
+                                        <linearGradient id="goldMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#F3E5AB"/>
+                                            <stop offset="50%" stop-color="#D4AF37"/>
+                                            <stop offset="100%" stop-color="#8A6614"/>
+                                        </linearGradient>
+                                        <linearGradient id="glassBottle" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="#1C1C24"/>
+                                            <stop offset="30%" stop-color="#2E2E3A"/>
+                                            <stop offset="70%" stop-color="#14141A"/>
+                                            <stop offset="100%" stop-color="#09090C"/>
+                                        </linearGradient>
+                                        <linearGradient id="amberLiquid" x1="0%" y1="0%" x2="0%" y2="100%">
+                                            <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.45"/>
+                                            <stop offset="100%" stop-color="#784B08" stop-opacity="0.85"/>
+                                        </linearGradient>
+                                    </defs>
+
+                                    <!-- Cap -->
+                                    <rect x="128" y="22" width="64" height="44" rx="6" fill="url(#goldMetal)"/>
+                                    <rect x="136" y="66" width="48" height="16" fill="#22222A"/>
+                                    
+                                    <!-- Bottle Shoulders & Body -->
+                                    <path d="M90 95 Q90 82 105 82 L215 82 Q230 82 230 95 L242 290 Q242 308 222 308 L98 308 Q78 308 78 290 Z"
+                                          fill="url(#glassBottle)" stroke="url(#goldMetal)" stroke-width="2.5"/>
+                                    
+                                    <!-- Inner Amber Perfume Essence -->
+                                    <path d="M96 135 L224 135 L232 286 Q232 298 218 298 L102 298 Q88 298 88 286 Z"
+                                          fill="url(#amberLiquid)"/>
+
+                                    <!-- Luxury Gold Plate Label -->
+                                    <rect x="106" y="145" width="108" height="118" rx="8" fill="#0D0D11" stroke="url(#goldMetal)" stroke-width="1.8"/>
+                                    <text x="160" y="182" text-anchor="middle" fill="#F3E5AB" font-family="Cinzel, serif" font-weight="bold" font-size="18" letter-spacing="3">WAVY</text>
+                                    <text x="160" y="202" text-anchor="middle" fill="#D4AF37" font-family="Montserrat, sans-serif" font-size="9" letter-spacing="4">PERFUME</text>
+                                    <line x1="125" y1="214" x2="195" y2="214" stroke="#D4AF37" stroke-width="0.8" stroke-opacity="0.6"/>
+                                    <text x="160" y="232" text-anchor="middle" fill="#CCCCCC" font-family="Cairo, sans-serif" font-size="9">إصدار النخبة الرجالي</text>
+                                    <text x="160" y="248" text-anchor="middle" fill="#D4AF37" font-family="Montserrat, sans-serif" font-size="8">100 ML • EXTRAIT</text>
+                                </svg>
+
+                                <!-- Floating Badge on Showcase -->
+                                <div class="mt-2 flex items-center gap-3 px-4 py-2.5 rounded-2xl bg-obsidian/90 border border-gold/40 shadow-lg">
+                                    <div class="w-8 h-8 rounded-lg bg-gold/20 flex items-center justify-center text-gold">
+                                        <i class="fa-solid fa-gem"></i>
+                                    </div>
+                                    <div class="text-right">
+                                        <div class="text-xs font-bold text-white">تشكيلة 2026 الحصرية</div>
+                                        <div class="text-[11px] text-gold">عطور • كروت NFC • ساعات • إكسسوارات</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE NFC EXPERIENCE SECTION ==================== -->
+    <section id="nfc-experience" class="py-20 bg-charcoal/70 border-y border-white/5 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+                <span class="text-xs font-bold tracking-widest uppercase text-gold font-modern">SMART NFC SOLUTIONS</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white">تكنولوجيا <span class="text-gold-gradient">WAVY NFC</span> الذكية</h2>
+                <p class="text-gray-400 text-sm sm:text-base">
+                    انقل حضورك المهني وتجارتك للمستقبل بلمسة واحدة على أي هاتف ذكي دون الحاجة لأي تطبيقات. اختر نوع الكارت لمعاينته تفاعلياً:
+                </p>
+            </div>
+
+            <!-- Interactive Mode Switcher -->
+            <div class="flex flex-wrap justify-center gap-3 mb-12">
+                <button onclick="switchNfcPreview('personal')" id="nfc-tab-personal"
+                        class="nfc-tab-btn px-6 py-3 rounded-xl font-bold text-sm transition bg-gold-gradient text-obsidian shadow-lg shadow-gold/20">
+                    <i class="fa-solid fa-user-tie ml-2"></i>كارت شخصي (VIP)
+                </button>
+                <button onclick="switchNfcPreview('corporate')" id="nfc-tab-corporate"
+                        class="nfc-tab-btn px-6 py-3 rounded-xl font-bold text-sm transition bg-cardDark text-gray-300 border border-white/10 hover:border-gold/40">
+                    <i class="fa-solid fa-building ml-2"></i>كروت الشركات والمؤسسات
+                </button>
+                <button onclick="switchNfcPreview('google')" id="nfc-tab-google"
+                        class="nfc-tab-btn px-6 py-3 rounded-xl font-bold text-sm transition bg-cardDark text-gray-300 border border-white/10 hover:border-gold/40">
+                    <i class="fa-brands fa-google ml-2"></i>كارت وستاند Google Reviews
+                </button>
+            </div>
+
+            <!-- Interactive Card & Details Grid -->
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+                <!-- 3D Tilt Card Preview -->
+                <div class="lg:col-span-6 flex justify-center nfc-card-perspective">
+                    <div id="interactive-nfc-card"
+                         onmousemove="tiltNfcCard(event)"
+                         onmouseleave="resetNfcCard()"
+                         class="nfc-card-inner relative w-full max-w-[430px] aspect-[1.586/1] rounded-2xl p-6 sm:p-8 flex flex-col justify-between overflow-hidden cursor-pointer select-none">
+                        
+                        <!-- Shimmer Overlay -->
+                        <div class="nfc-shimmer absolute inset-0 pointer-events-none"></div>
+
+                        <!-- Top Row of Card -->
+                        <div class="flex items-start justify-between relative z-10">
+                            <div>
+                                <div class="font-luxury text-gold font-bold tracking-widest text-base sm:text-lg" id="card-brand-top">WAVY NFC</div>
+                                <div class="text-[11px] text-gray-400 font-modern" id="card-edition-tag">MATTE BLACK EDITION</div>
+                            </div>
+                            <!-- Contactless Wave Icon -->
+                            <div class="relative flex items-center justify-center w-10 h-10 rounded-full bg-gold/10 border border-gold/30 text-gold">
+                                <span class="nfc-wave-ring absolute inset-0 rounded-full border border-gold"></span>
+                                <i class="fa-solid fa-wifi rotate-90 text-base"></i>
+                            </div>
+                        </div>
+
+                        <!-- Center Dynamic Content -->
+                        <div class="relative z-10 my-auto" id="card-center-content">
+                            <div class="text-xl sm:text-2xl font-extrabold text-white tracking-wide">أحمد المنصوري</div>
+                            <div class="text-xs sm:text-sm text-gold font-semibold mt-0.5">المدير التنفيذي • CEO & Founder</div>
+                        </div>
+
+                        <!-- Bottom Row of Card -->
+                        <div class="flex items-end justify-between relative z-10 border-t border-white/10 pt-3">
+                            <div class="flex items-center gap-2 text-xs text-gray-300" id="card-bottom-left">
+                                <i class="fa-solid fa-mobile-screen-button text-gold"></i>
+                                <span>مرّر الكارت على الهاتف للمشاركة الفورية</span>
+                            </div>
+                            <div class="w-9 h-7 rounded bg-gradient-to-tr from-gold-dark via-gold to-gold-light opacity-90 flex items-center justify-center">
+                                <div class="w-5 h-3.5 border border-obsidian/50 rounded-xs"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature Explanation for Active Mode -->
+                <div class="lg:col-span-6 space-y-6" id="nfc-mode-details">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-gold/15 text-gold text-xs font-bold">
+                        <i class="fa-solid fa-bolt"></i>
+                        <span>بديل ذكي لـ 10,000 كارت ورقي</span>
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-white" id="nfc-detail-title">
+                        كارت شخصي ذكي بتصميم أسود مطفي أو معدني فاخر
+                    </h3>
+                    <p class="text-gray-300 text-sm sm:text-base leading-relaxed" id="nfc-detail-desc">
+                        اترك انطباعاً لا يُنسى في كل اجتماع. بلمسة واحدة على هاتف عميلك، يفتح بروفايلك الرقمي الكامل شاملاً أرقامك، واتساب، حسابات السوشيال ميديا، وزر حفظ جهة الاتصال مباشرة.
+                    </p>
+                    <ul class="space-y-3 text-sm text-gray-200" id="nfc-detail-list">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-gold"></i>
+                            <span>تعديل بياناتك وروابطك في أي وقت مجاناً مدى الحياة</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-gold"></i>
+                            <span>طباعة اسمك أو شعارك بدقة ليزر فائقة الجودة</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-gold"></i>
+                            <span>يعمل مع جميع هواتف iPhone و Android بدون تطبيقات</span>
+                        </li>
+                    </ul>
+                    <div class="pt-2">
+                        <a href="#store" onclick="filterProducts('nfc')"
+                           class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gold-gradient text-obsidian font-extrabold text-sm hover:opacity-95 transition">
+                            <span>اطلب كارتك الذكي الآن</span>
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STOREFRONT & CATEGORIES ==================== -->
+    <section id="store" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Title -->
+            <div class="text-center max-w-3xl mx-auto mb-10 space-y-3">
+                <span class="text-xs font-bold tracking-widest uppercase text-gold font-modern">WAVY COLLECTION</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white">متجر <span class="text-gold-gradient">ويفي بيرفيوم</span> الرجالي</h2>
+                <p class="text-gray-400 text-sm sm:text-base">
+                    اختر ما يليق بأسلوبك وطموحك من أرقى العطور، كروت الـ NFC الذكية، الساعات، النظارات، والمحافظ الشبابية.
+                </p>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="flex items-center justify-start sm:justify-center gap-2.5 overflow-x-auto pb-4 mb-10 no-scrollbar" id="category-filters">
+                <button onclick="filterProducts('all')" data-cat="all"
+                        class="cat-btn active shrink-0 px-5 py-2.5 rounded-xl text-sm font-bold bg-gold-gradient text-obsidian shadow-md">
+                    الكل (12)
+                </button>
+                <button onclick="filterProducts('perfumes')" data-cat="perfumes"
+                        class="cat-btn shrink-0 px-5 py-2.5 rounded-xl text-sm font-bold bg-cardDark text-gray-300 border border-white/10 hover:border-gold/40 transition">
+                    <i class="fa-solid fa-spray-can-sparkles ml-1.5 text-gold"></i>العطور الفاخرة
+                </button>
+                <button onclick="filterProducts('nfc')" data-cat="nfc"
+                        class="cat-btn shrink-0 px-5 py-2.5 rounded-xl text-sm font-bold bg-cardDark text-gray-300 border border-white/10 hover:border-gold/40 transition">
+                    <i class="fa-solid fa-wifi rotate-90 ml-1.5 text-gold"></i>كروت NFC وجوجل ريفيوز
+                </button>
+                <button onclick="filterProducts('watches')" data-cat="watches"
+                        class="cat-btn shrink-0 px-5 py-2.5 rounded-xl text-sm font-bold bg-cardDark text-gray-300 border border-white/10 hover:border-gold/40 transition">
+                    <i class="fa-regular fa-clock ml-1.5 text-gold"></i>الساعات الكلاسيكية
+                </button>
+                <button onclick="filterProducts('sunglasses')" data-cat="sunglasses"
+                        class="cat-btn shrink-0 px-5 py-2.5 rounded-xl text-sm font-bold bg-cardDark text-gray-300 border border-white/10 hover:border-gold/40 transition">
+                    <i class="fa-solid fa-glasses ml-1.5 text-gold"></i>النظارات الرجالية
+                </button>
+                <button onclick="filterProducts('accessories')" data-cat="accessories"
+                        class="cat-btn shrink-0 px-5 py-2.5 rounded-xl text-sm font-bold bg-cardDark text-gray-300 border border-white/10 hover:border-gold/40 transition">
+                    <i class="fa-solid fa-wallet ml-1.5 text-gold"></i>المحافظ والإكسسوارات
+                </button>
+            </div>
+
+            <!-- Products Grid -->
+            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- Populated dynamically via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY WAVY BRAND PILLARS ==================== -->
+    <section id="why-wavy" class="py-16 bg-charcoal/60 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center text-gold shrink-0">
+                        <i class="fa-solid fa-award text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-lg mb-1">جودة تليق بطموحك</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">تركيبات عطرية فرنسية مركزة، وخامات معدنية وجلدية مختارة بعناية فائقة لتدوم طويلاً.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center text-gold shrink-0">
+                        <i class="fa-solid fa-microchip text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-lg mb-1">برمجة وتخصيص كامل</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">نجهز لك كارت الـ NFC الشخصي أو كارت جوجل ريفيوز باسمك ولوجو شركتك جاهزاً للاستخدام الفوري.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center text-gold shrink-0">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-lg mb-1">تأكيد سريع وشحن لجميع المحافظات</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">اطلب أونلاين وأكّد أوردرك مباشرة عبر واتساب مع فريق خدمة عملاء ويفي بيرفيوم.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-obsidian border-t border-white/10 pt-14 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-gold-gradient flex items-center justify-center font-luxury font-black text-obsidian text-lg">W</div>
+                        <div>
+                            <div class="font-luxury font-bold text-lg text-white tracking-wider">WAVY PERFUME</div>
+                            <div class="text-xs text-gold">ويفي بيرفيوم • للرجال فقط</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        وجهتك الأولى لكل ما يخص أناقة الرجل العصري، من العطور الفاخرة وكروت الـ NFC الذكية إلى الساعات الكلاسيكية والمحافظ والنظارات.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4">الأقسام الرئيسية</h4>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="#store" onclick="filterProducts('perfumes')" class="hover:text-gold transition">العطور الرجالية الفاخرة</a></li>
+                        <li><a href="#store" onclick="filterProducts('nfc')" class="hover:text-gold transition">كروت NFC الشخصية والشركات</a></li>
+                        <li><a href="#store" onclick="filterProducts('nfc')" class="hover:text-gold transition">ستاندات وكروت Google Reviews</a></li>
+                        <li><a href="#store" onclick="filterProducts('watches')" class="hover:text-gold transition">الساعات الكلاسيكية والنظارات</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4">تواصل وتأكيد الطلبات</h4>
+                    <p class="text-gray-400 text-sm mb-4">للاستفسارات السريعة وتخصيص كروت الشركات والجملة عبر واتساب:</p>
+                    <a href="https://wa.me/201032805848" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center gap-3 px-5 py-3 rounded-xl bg-emerald-600/20 border border-emerald-500/40 text-emerald-400 hover:bg-emerald-600/30 transition font-bold text-sm">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span dir="ltr">010 3280 5848</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+                <p>© 2026 WAVY PERFUME (ويفي بيرفيوم). جميع الحقوق محفوظة.</p>
+                <p class="font-modern">CRAFTED FOR MODERN MEN'S AMBITION</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== PRODUCT QUICK VIEW / CUSTOMIZATION MODAL ==================== -->
+    <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="bg-cardDark border border-gold/40 rounded-3xl max-w-xl w-full p-6 sm:p-8 relative shadow-2xl max-h-[90vh] overflow-y-auto">
+            <button onclick="closeProductModal()" class="absolute top-5 left-5 w-9 h-9 rounded-full bg-white/5 hover:bg-white/15 text-gray-300 flex items-center justify-center transition">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- ==================== SLIDE-OVER SHOPPING CART & WHATSAPP CHECKOUT ==================== -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+        <!-- Backdrop -->
+        <div onclick="toggleCart(false)" class="absolute inset-0 bg-black/75 backdrop-blur-xs transition-opacity"></div>
+
+        <!-- Drawer Panel -->
+        <div class="absolute top-0 left-0 h-full w-full max-w-md bg-charcoal border-r border-gold/30 shadow-2xl flex flex-col">
+            <!-- Cart Header -->
+            <div class="p-5 border-b border-white/10 flex items-center justify-between bg-obsidian">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-bag-shopping text-gold text-xl"></i>
+                    <h3 class="font-extrabold text-lg text-white">سلة مشترياتك</h3>
+                </div>
+                <button onclick="toggleCart(false)" class="w-9 h-9 rounded-xl bg-white/5 hover:bg-white/15 text-gray-300 flex items-center justify-center transition">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Cart Items & Checkout Form Scrollable Area -->
+            <div class="flex-1 overflow-y-auto p-5 space-y-6">
+                <!-- Items Container -->
+                <div id="cart-items-container" class="space-y-3">
+                    <!-- Rendered dynamically -->
+                </div>
+
+                <!-- Checkout Customer Details Form -->
+                <div id="checkout-form-section" class="hidden pt-4 border-t border-white/10 space-y-4">
+                    <h4 class="font-bold text-gold text-sm flex items-center gap-2">
+                        <i class="fa-solid fa-truck-fast"></i>
+                        <span>بيانات الشحن وتأكيد الأوردر</span>
+                    </h4>
+
+                    <div>
+                        <label class="block text-xs text-gray-300 mb-1.5 font-semibold">الاسم بالكامل *</label>
+                        <input type="text" id="cust-name" placeholder="مثال: محمود طارق"
+                               class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 focus:border-gold focus:outline-none text-sm text-white">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs text-gray-300 mb-1.5 font-semibold">رقم الهاتف (واتساب / اتصال) *</label>
+                        <input type="tel" id="cust-phone" placeholder="010xxxxxxxx"
+                               class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 focus:border-gold focus:outline-none text-sm text-white text-right">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs text-gray-300 mb-1.5 font-semibold">المحافظة والعنوان بالتفصيل *</label>
+                        <input type="text" id="cust-address" placeholder="المحافظة - المدينة - الشارع ورقم العقار"
+                               class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 focus:border-gold focus:outline-none text-sm text-white">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs text-gray-300 mb-1.5 font-semibold">ملاحظات إضافية (اختياري)</label>
+                        <textarea id="cust-notes" rows="2" placeholder="أي تفاصيل تخص طباعة كارت NFC أو موعد الاستلام..."
+                                  class="w-full px-4 py-2 rounded-xl bg-obsidian border border-white/15 focus:border-gold focus:outline-none text-sm text-white"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cart Footer & WhatsApp Order CTA -->
+            <div id="cart-footer" class="p-5 bg-obsidian border-t border-white/10 space-y-4 hidden">
+                <div class="flex items-center justify-between text-base">
+                    <span class="text-gray-400 font-semibold">الإجمالي الكلي:</span>
+                    <span id="cart-total-price" class="text-2xl font-black text-gold">0 ج.م</span>
+                </div>
+
+                <button onclick="confirmOrderViaWhatsApp()"
+                        class="w-full py-4 rounded-2xl bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-400 hover:to-emerald-500 text-white font-extrabold text-base shadow-lg shadow-emerald-600/25 flex items-center justify-center gap-2.5 transition transform active:scale-[0.99]">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span>تأكيد الأوردر على واتساب الآن</span>
+                </button>
+                <p class="text-[11px] text-center text-gray-400">سيتم تحويلك مباشرة إلى واتساب براند ويفي بيرفيوم (<span dir="ltr">01032805848</span>) لتأكيد الطلب</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== FLOATING WHATSAPP BUTTON ==================== -->
+    <a href="https://wa.me/201032805848?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20WAVY%20PERFUME%20%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%D9%83%D9%85"
+       target="_blank" rel="noopener noreferrer" aria-label="تواصل واتساب"
+       class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white shadow-xl shadow-emerald-500/30 flex items-center justify-center text-3xl transition hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- ==================== TOAST NOTIFICATION CONTAINER ==================== -->
+    <div id="toast-container" class="fixed bottom-6 left-6 z-50 space-y-2 pointer-events-none"></div>
+
+    <!-- ==================== JAVASCRIPT APPLICATION LOGIC ==================== -->
+    <script>
+        // Brand Official WhatsApp Number (International Egypt Format)
+        const WHATSAPP_NUMBER = "201032805848";
+
+        // Product Catalog Data
+        const PRODUCTS = [
+            {
+                id: "perfume-noir",
+                category: "perfumes",
+                categoryLabel: "عطور فاخرة",
+                name: "WAVY Noir Intense 100ml",
+                arabicName: "عطر ويفي نوار إنتنس",
+                price: 850,
+                badge: "الأكثر مبيعاً",
+                specs: "عود ملكي • عنبر • فانيليا مدخنة",
+                description: "عطر رجالي شتوي ومسائي فائق التركيز، يمنحك حضوراً طاغياً وثباتاً يدوم لأكثر من 24 ساعة على الملابس.",
+                visualType: "perfume-gold",
+                customizable: false
+            },
+            {
+                id: "perfume-ambition",
+                category: "perfumes",
+                categoryLabel: "عطور فاخرة",
+                name: "WAVY Ambition 100ml",
+                arabicName: "عطر ويفي أمبيشن (الطموح)",
+                price: 790,
+                badge: "إصدار خاص",
+                specs: "برغموت • أخشاب الأرز • جلد فاخر",
+                description: "مصمم خصيصاً لرواد الأعمال والشباب الطموح، يجمع بين الانتعاش الرسمي والفخامة الهادئة طوال اليوم.",
+                visualType: "perfume-silver",
+                customizable: false
+            },
+            {
+                id: "nfc-personal-vip",
+                category: "nfc",
+                categoryLabel: "كروت NFC الذكية",
+                name: "WAVY Smart NFC Personal Card",
+                arabicName: "كارت NFC شخصي (أسود مطفي VIP)",
+                price: 350,
+                badge: "تخصيص بالاسم",
+                specs: "مقاوم للماء • بروفايل رقمي مجاني",
+                description: "كارتك الشخصي الذكي مطبوع عليه اسمك ولقبك المهني، يشارك كل حساباتك وبيانات اتصالك بلمسة واحدة على أي هاتف.",
+                visualType: "nfc-personal",
+                customizable: true,
+                customPlaceholder: "اكتب الاسم والمسمى الوظيفي المراد طباعته على الكارت"
+            },
+            {
+                id: "nfc-corporate-pack",
+                category: "nfc",
+                categoryLabel: "كروت NFC الذكية",
+                name: "WAVY Corporate NFC Identity",
+                arabicName: "كارت NFC للشركات وفرق العمل",
+                price: 420,
+                badge: "للشركات",
+                specs: "طباعة لوجو الشركة • لوحة تحكم",
+                description: "ارتقِ بهوية شركتك وموظفيك بكروت ذكية تحمل شعار المؤسسة وتوجه العملاء مباشرة لموقعك أو ملف الشركة.",
+                visualType: "nfc-corporate",
+                customizable: true,
+                customPlaceholder: "اكتب اسم الشركة أو تفاصيل اللوجو والبيانات"
+            },
+            {
+                id: "nfc-google-reviews",
+                category: "nfc",
+                categoryLabel: "كروت NFC الذكية",
+                name: "WAVY Google Reviews Tap Card",
+                arabicName: "كارت تقييمات جوجل (Google Reviews)",
+                price: 380,
+                badge: "ارفع تقييمك 5★",
+                specs: "رابط تقييم مباشر • NFC + QR",
+                description: "ضاعف تقييمات 5 نجوم لنشاطك التجاري أو عيادتك أو مطعمك! بلمسة واحدة يفتح للعميل صفحة التقييم على خرائط جوجل فوراً.",
+                visualType: "nfc-google",
+                customizable: true,
+                customPlaceholder: "اكتب اسم النشاط التجاري أو رابط خرائط جوجل"
+            },
+            {
+                id: "watch-royal-chronograph",
+                category: "watches",
+                categoryLabel: "ساعات كلاسيكية",
+                name: "WAVY Classic Sovereign Watch",
+                arabicName: "ساعة ويفي سوفرين الكلاسيكية",
+                price: 1450,
+                badge: "فخامة كلاسيك",
+                specs: "ستانلس ستيل مقاوم للصدأ • زجاج ضد الخدش",
+                description: "ساعة رجالية بتصميم كلاسيكي أنيق وميناء أسود مع عقارب ذهبية تمنح معصمك هيبة استثنائية في المناسبات والاجتماعات.",
+                visualType: "watch",
+                customizable: false
+            },
+            {
+                id: "watch-leather-exec",
+                category: "watches",
+                categoryLabel: "ساعات كلاسيكية",
+                name: "WAVY Executive Leather Watch",
+                arabicName: "ساعة ويفي إكزيكتيف جلد طبيعي",
+                price: 1290,
+                badge: "محدود",
+                specs: "سوار جلد طبيعي فاخر • حركة كوارتز دقيقة",
+                description: "تصميم نحيف وأنيق يناسب البدلات الرسمية والملابس الكاجوال الراقية.",
+                visualType: "watch-leather",
+                customizable: false
+            },
+            {
+                id: "sunglasses-aviator-gold",
+                category: "sunglasses",
+                categoryLabel: "نظارات رجالية",
+                name: "WAVY Apex Polarized Sunglasses",
+                arabicName: "نظارة ويفي أبيكس شمسية مستقطبة",
+                price: 680,
+                badge: "حماية UV400",
+                specs: "عدسات Polarized • إطار معدني خفيف",
+                description: "نظارة رجالية جريئة بإطار معدني ذهبي داكن وعدسات مستقطبة تحمي العين وتضفي جاذبية سينمائية.",
+                visualType: "sunglasses",
+                customizable: false
+            },
+            {
+                id: "wallet-carbon-smart",
+                category: "accessories",
+                categoryLabel: "محافظ وإكسسوارات",
+                name: "WAVY Carbon RFID Pop-Up Wallet",
+                arabicName: "محفظة ويفي كاربون فايبر الذكية",
+                price: 520,
+                badge: "حماية RFID",
+                specs: "ألومنيوم وكاربون فايبر • زر إخراج الكروت",
+                description: "محفظة شبابية عصرية تحمي بطاقاتك البنكية من السرقة الإلكترونية مع آلية إخراج سريعة للكروت ومكان للنقود.",
+                visualType: "wallet",
+                customizable: false
+            },
+            {
+                id: "accessory-gift-box",
+                category: "accessories",
+                categoryLabel: "محافظ وإكسسوارات",
+                name: "WAVY Gentleman Signature Box",
+                arabicName: "بوكس ويفي الملكي (عطر + محفظة + كارت NFC)",
+                price: 1590,
+                badge: "عرض الباكدج",
+                specs: "تغليف هدايا فاخر • توفير 250 ج.م",
+                description: "الباكدج المتكامل للرجل العصري أو كهدية استثنائية: يضم عطر ويفي 100ml + محفظة جلدية + كارت NFC شخصي باسمك.",
+                visualType: "box",
+                customizable: true,
+                customPlaceholder: "اكتب الاسم المطلوب طباعته على كارت الـ NFC داخل البوكس"
+            }
+        ];
+
+        // Cart State (persisted in localStorage)
+        let cart = JSON.parse(localStorage.getItem('wavy_perfume_cart')) || [];
+
+        // Generate Crisp SVG Artwork per Product Type
+        function getProductArtwork(type) {
+            switch (type) {
+                case 'perfume-gold':
+                case 'perfume-silver':
+                    const accent = type === 'perfume-gold' ? '#D4AF37' : '#CBD5E1';
+                    return `
+                        <svg viewBox="0 0 200 180" class="w-36 h-36 mx-auto drop-shadow-lg">
+                            <rect x="82" y="18" width="36" height="24" rx="4" fill="${accent}"/>
+                            <rect x="60" y="48" width="80" height="112" rx="12" fill="#121217" stroke="${accent}" stroke-width="2"/>
+                            <rect x="72" y="72" width="56" height="64" rx="6" fill="#09090C" stroke="${accent}" stroke-width="1"/>
+                            <text x="100" y="100" text-anchor="middle" fill="${accent}" font-family="Cinzel, serif" font-weight="bold" font-size="12">WAVY</text>
+                            <text x="100" y="116" text-anchor="middle" fill="#9CA3AF" font-size="7" font-family="Montserrat">100 ML</text>
+                        </svg>`;
+                case 'nfc-personal':
+                case 'nfc-corporate':
+                case 'nfc-google':
+                    const cardColor = type === 'nfc-google' ? '#38BDF8' : '#D4AF37';
+                    const cardTitle = type === 'nfc-google' ? 'GOOGLE 5★' : (type === 'nfc-corporate' ? 'CORPORATE' : 'VIP NFC');
+                    return `
+                        <svg viewBox="0 0 220 160" class="w-40 h-36 mx-auto drop-shadow-lg">
+                            <rect x="20" y="25" width="180" height="110" rx="14" fill="#111116" stroke="${cardColor}" stroke-width="2"/>
+                            <text x="38" y="55" fill="${cardColor}" font-family="Cinzel, serif" font-weight="bold" font-size="13">WAVY</text>
+                            <text x="38" y="112" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-weight="bold" font-size="11">${cardTitle}</text>
+                            <circle cx="172" cy="52" r="12" fill="none" stroke="${cardColor}" stroke-width="1.5" stroke-dasharray="3 2"/>
+                            <path d="M168 52 Q172 47 176 52 M165 52 Q172 43 179 52" stroke="${cardColor}" stroke-width="1.5" fill="none"/>
+                        </svg>`;
+                case 'watch':
+                case 'watch-leather':
+                    return `
+                        <svg viewBox="0 0 200 180" class="w-36 h-36 mx-auto drop-shadow-lg">
+                            <rect x="82" y="10" width="36" height="160" rx="6" fill="#1F1F27" stroke="#D4AF37" stroke-width="1.2"/>
+                            <circle cx="100" cy="90" r="44" fill="#0C0C10" stroke="#D4AF37" stroke-width="3"/>
+                            <circle cx="100" cy="90" r="36" fill="none" stroke="#D4AF37" stroke-width="0.7" stroke-opacity="0.5"/>
+                            <line x1="100" y1="90" x2="100" y2="64" stroke="#F3E5AB" stroke-width="2.5" stroke-linecap="round"/>
+                            <line x1="100" y1="90" x2="120" y2="90" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="100" cy="90" r="3" fill="#D4AF37"/>
+                        </svg>`;
+                case 'sunglasses':
+                    return `
+                        <svg viewBox="0 0 220 160" class="w-40 h-36 mx-auto drop-shadow-lg">
+                            <rect x="24" y="55" width="74" height="48" rx="14" fill="#14141A" stroke="#D4AF37" stroke-width="2.5"/>
+                            <rect x="122" y="55" width="74" height="48" rx="14" fill="#14141A" stroke="#D4AF37" stroke-width="2.5"/>
+                            <path d="M98 70 Q110 62 122 70" stroke="#D4AF37" stroke-width="3" fill="none"/>
+                            <line x1="36" y1="66" x2="54" y2="90" stroke="#F3E5AB" stroke-width="1.5" stroke-opacity="0.35"/>
+                            <line x1="134" y1="66" x2="152" y2="90" stroke="#F3E5AB" stroke-width="1.5" stroke-opacity="0.35"/>
+                        </svg>`;
+                default:
+                    return `
+                        <svg viewBox="0 0 200 180" class="w-36 h-36 mx-auto drop-shadow-lg">
+                            <rect x="35" y="42" width="130" height="96" rx="14" fill="#14141B" stroke="#D4AF37" stroke-width="2"/>
+                            <rect x="52" y="30" width="96" height="20" rx="4" fill="#D4AF37" fill-opacity="0.85"/>
+                            <text x="100" y="96" text-anchor="middle" fill="#F3E5AB" font-family="Cinzel, serif" font-weight="bold" font-size="14">WAVY VIP</text>
+                        </svg>`;
+            }
+        }
+
+        // Render Products into Grid
+        function renderProducts(filter = 'all') {
+            const grid = document.getElementById('products-grid');
+            const filtered = filter === 'all' ? PRODUCTS : PRODUCTS.filter(p => p.category === filter);
+
+            grid.innerHTML = filtered.map(product => `
+                <div class="glass-card rounded-2xl p-5 flex flex-col justify-between group relative overflow-hidden">
+                    <!-- Top Badge -->
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-[11px] font-bold px-2.5 py-1 rounded-lg bg-white/5 text-gray-300 border border-white/10">
+                            ${product.categoryLabel}
+                        </span>
+                        <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg bg-gold/15 text-gold border border-gold/30">
+                            ${product.badge}
+                        </span>
+                    </div>
+
+                    <!-- Product Artwork & Quick View Trigger -->
+                    <div onclick="openProductModal('${product.id}')" class="cursor-pointer py-4 my-1 rounded-xl bg-obsidian/60 border border-white/5 group-hover:border-gold/25 transition flex items-center justify-center relative">
+                        ${getProductArtwork(product.visualType)}
+                        <span class="absolute bottom-2 left-2 text-[11px] text-gray-400 bg-black/60 px-2 py-0.5 rounded-md opacity-0 group-hover:opacity-100 transition">
+                            <i class="fa-solid fa-eye ml-1 text-gold"></i>التفاصيل
+                        </span>
+                    </div>
+
+                    <!-- Product Info -->
+                    <div class="mt-4 space-y-1.5">
+                        <div class="text-[11px] font-modern text-gold/80 tracking-wider uppercase">${product.name}</div>
+                        <h3 onclick="openProductModal('${product.id}')" class="font-extrabold text-base text-white group-hover:text-gold transition cursor-pointer">
+                            ${product.arabicName}
+                        </h3>
+                        <p class="text-xs text-gray-400 line-clamp-1">${product.specs}</p>
+                    </div>
+
+                    <!-- Price & Add to Cart -->
+                    <div class="mt-5 pt-4 border-t border-white/10 flex items-center justify-between gap-2">
+                        <div>
+                            <span class="text-lg font-black text-white">${product.price.toLocaleString()}</span>
+                            <span class="text-xs text-gold font-bold mr-0.5">ج.م</span>
+                        </div>
+
+                        <button onclick="${product.customizable ? `openProductModal('${product.id}')` : `addToCart('${product.id}')`}"
+                                class="px-4 py-2.5 rounded-xl bg-gold-gradient text-obsidian font-extrabold text-xs flex items-center gap-1.5 shadow-md hover:scale-[1.03] transition">
+                            <i class="fa-solid ${product.customizable ? 'fa-pen-nib' : 'fa-cart-plus'}"></i>
+                            <span>${product.customizable ? 'خصّص وأضف' : 'أضف للسلة'}</span>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Filter Category Buttons
+        function filterProducts(category) {
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                if (btn.dataset.cat === category) {
+                    btn.className = "cat-btn active shrink-0 px-5 py-2.5 rounded-xl text-sm font-bold bg-gold-gradient text-obsidian shadow-md";
+                } else {
+                    btn.className = "cat-btn shrink-0 px-5 py-2.5 rounded-xl text-sm font-bold bg-cardDark text-gray-300 border border-white/10 hover:border-gold/40 transition";
+                }
+            });
+            renderProducts(category);
+        }
+
+        // Open Product Details / Customization Modal
+        function openProductModal(productId) {
+            const product = PRODUCTS.find(p => p.id === productId);
+            if (!product) return;
+
+            const modalBody = document.getElementById('modal-body');
+            modalBody.innerHTML = `
+                <div class="space-y-5">
+                    <div class="p-6 rounded-2xl bg-obsidian border border-white/10 flex items-center justify-center">
+                        ${getProductArtwork(product.visualType)}
+                    </div>
+
+                    <div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-modern text-gold uppercase tracking-wider">${product.name}</span>
+                            <span class="text-xs px-2.5 py-0.5 rounded-full bg-gold/15 text-gold font-bold">${product.categoryLabel}</span>
+                        </div>
+                        <h3 class="text-2xl font-black text-white mt-1">${product.arabicName}</h3>
+                        <div class="text-2xl font-black text-gold mt-2">${product.price.toLocaleString()} ج.م</div>
+                    </div>
+
+                    <p class="text-sm text-gray-300 leading-relaxed">${product.description}</p>
+
+                    <div class="p-3.5 rounded-xl bg-white/5 border border-white/10 text-xs text-gray-300">
+                        <strong class="text-gold">المواصفات:</strong> ${product.specs}
+                    </div>
+
+                    ${product.customizable ? `
+                        <div class="space-y-2">
+                            <label class="block text-xs font-bold text-gold">
+                                <i class="fa-solid fa-wand-magic-sparkles ml-1"></i>
+                                بيانات الطباعة والبرمجة على الكارت:
+                            </label>
+                            <input type="text" id="modal-custom-note" placeholder="${product.customPlaceholder}"
+                                   class="w-full px-4 py-3 rounded-xl bg-obsidian border border-gold/40 focus:border-gold focus:outline-none text-sm text-white">
+                        </div>
+                    ` : ''}
+
+                    <button onclick="handleModalAddToCart('${product.id}')"
+                            class="w-full py-4 rounded-2xl bg-gold-gradient text-obsidian font-extrabold text-base shadow-lg shadow-gold/20 flex items-center justify-center gap-2 hover:opacity-95 transition">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span>إضافة إلى سلة المشتريات</span>
+                    </button>
+                </div>
+            `;
+
+            const modal = document.getElementById('product-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeProductModal() {
+            const modal = document.getElementById('product-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function handleModalAddToCart(productId) {
+            const customInput = document.getElementById('modal-custom-note');
+            const customText = customInput ? customInput.value.trim() : '';
+            addToCart(productId, customText);
+            closeProductModal();
+        }
+
+        // Cart Management Functions
+        function addToCart(productId, customNote = '') {
+            const product = PRODUCTS.find(p => p.id === productId);
+            if (!product) return;
+
+            const existingIndex = cart.findIndex(item => item.id === productId && item.customNote === customNote);
+            if (existingIndex > -1) {
+                cart[existingIndex].qty += 1;
+            } else {
+                cart.push({
+                    id: product.id,
+                    arabicName: product.arabicName,
+                    price: product.price,
+                    qty: 1,
+                    customNote: customNote
+                });
+            }
+
+            saveAndRenderCart();
+            showToast(`تمت إضافة "${product.arabicName}" إلى السلة`);
+        }
+
+        function updateQty(index, delta) {
+            if (!cart[index]) return;
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) {
+                cart.splice(index, 1);
+            }
+            saveAndRenderCart();
+        }
+
+        function removeItem(index) {
+            cart.splice(index, 1);
+            saveAndRenderCart();
+        }
+
+        function saveAndRenderCart() {
+            localStorage.setItem('wavy_perfume_cart', JSON.stringify(cart));
+
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            document.getElementById('cart-badge').textContent = totalItems;
+
+            const container = document.getElementById('cart-items-container');
+            const formSection = document.getElementById('checkout-form-section');
+            const footer = document.getElementById('cart-footer');
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-14 space-y-4">
+                        <div class="w-16 h-16 rounded-full bg-white/5 mx-auto flex items-center justify-center text-gray-500 text-2xl">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </div>
+                        <p class="text-gray-400 font-semibold">سلة مشترياتك فارغة حالياً</p>
+                        <button onclick="toggleCart(false)" class="px-5 py-2.5 rounded-xl bg-gold/15 text-gold text-xs font-bold border border-gold/30">
+                            تصفح المنتجات الآن
+                        </button>
+                    </div>
+                `;
+                formSection.classList.add('hidden');
+                footer.classList.add('hidden');
+                return;
+            }
+
+            formSection.classList.remove('hidden');
+            footer.classList.remove('hidden');
+            document.getElementById('cart-total-price').textContent = `${totalPrice.toLocaleString()} ج.م`;
+
+            container.innerHTML = cart.map((item, idx) => `
+                <div class="p-3.5 rounded-2xl bg-obsidian border border-white/10 flex items-center justify-between gap-3">
+                    <div class="space-y-1 flex-1">
+                        <h4 class="text-sm font-bold text-white">${item.arabicName}</h4>
+                        ${item.customNote ? `<div class="text-[11px] text-gold bg-gold/10 px-2 py-0.5 rounded inline-block">تخصيص: ${item.customNote}</div>` : ''}
+                        <div class="text-xs text-gray-400">${item.price.toLocaleString()} ج.م × ${item.qty}</div>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <button onclick="updateQty(${idx}, -1)" class="w-7 h-7 rounded-lg bg-white/5 hover:bg-white/15 text-white text-xs flex items-center justify-center">
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+                        <span class="text-sm font-bold w-5 text-center">${item.qty}</span>
+                        <button onclick="updateQty(${idx}, 1)" class="w-7 h-7 rounded-lg bg-white/5 hover:bg-white/15 text-white text-xs flex items-center justify-center">
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+                        <button onclick="removeItem(${idx})" class="w-7 h-7 rounded-lg text-red-400 hover:bg-red-500/15 text-xs flex items-center justify-center mr-1">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleCart(open) {
+            const drawer = document.getElementById('cart-drawer');
+            if (open) {
+                drawer.classList.remove('hidden');
+            } else {
+                drawer.classList.add('hidden');
+            }
+        }
+
+        // Confirm Order via WhatsApp (01032805848)
+        function confirmOrderViaWhatsApp() {
+            if (cart.length === 0) return;
+
+            const name = document.getElementById('cust-name').value.trim();
+            const phone = document.getElementById('cust-phone').value.trim();
+            const address = document.getElementById('cust-address').value.trim();
+            const notes = document.getElementById('cust-notes').value.trim();
+
+            if (!name || !phone || !address) {
+                showToast('من فضلك أدخل الاسم ورقم الهاتف والعنوان لتأكيد الأوردر', true);
+                return;
+            }
+
+            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            let orderLines = cart.map((item, i) => {
+                let line = `${i + 1}. *${item.arabicName}* (الكمية: ${item.qty}) — ${(item.price * item.qty).toLocaleString()} ج.م`;
+                if (item.customNote) {
+                    line += `\n   ↳ _بيانات الطباعة/التخصيص:_ ${item.customNote}`;
+                }
+                return line;
+            }).join('\n');
+
+            const message =
+`👑 *طلب جديد من متجر WAVY PERFUME (ويفي بيرفيوم)* 👑
+━━━━━━━━━━━━━━━
+👤 *بيانات العميل:*
+• الاسم: ${name}
+• الهاتف: ${phone}
+• العنوان: ${address}
+${notes ? `• ملاحظات: ${notes}\n` : ''}━━━━━━━━━━━━━━━
+🛍️ *تفاصيل المنتجات:*
+${orderLines}
+━━━━━━━━━━━━━━━
+💰 *الإجمالي المطلوب:* ${totalPrice.toLocaleString()} ج.م
+
+برجاء تأكيد الأوردر وموعد الشحن. شكراً لاختياركم ويفي بيرفيوم ✨`;
+
+            const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        }
+
+        // Interactive NFC Card 3D Tilt & Mode Switching
+        const NFC_MODES = {
+            personal: {
+                brandTop: "WAVY NFC",
+                edition: "MATTE BLACK VIP EDITION",
+                centerHtml: `
+                    <div class="text-xl sm:text-2xl font-extrabold text-white tracking-wide">أحمد المنصوري</div>
+                    <div class="text-xs sm:text-sm text-gold font-semibold mt-0.5">المدير التنفيذي • CEO & Founder</div>
+                `,
+                bottomLeft: `<i class="fa-solid fa-mobile-screen-button text-gold"></i><span>مرّر الكارت على الهاتف للمشاركة الفورية</span>`,
+                title: "كارت شخصي ذكي بتصميم أسود مطفي أو معدني فاخر",
+                desc: "اترك انطباعاً لا يُنسى في كل اجتماع. بلمسة واحدة على هاتف عميلك، يفتح بروفايلك الرقمي الكامل شاملاً أرقامك، واتساب، حسابات السوشيال ميديا، وزر حفظ جهة الاتصال مباشرة.",
+                bullets: [
+                    "تعديل بياناتك وروابطك في أي وقت مجاناً مدى الحياة",
+                    "طباعة اسمك أو شعارك بدقة ليزر فائقة الجودة",
+                    "يعمل مع جميع هواتف iPhone و Android بدون تطبيقات"
+                ]
+            },
+            corporate: {
+                brandTop: "WAVY CORPORATE",
+                edition: "ENTERPRISE SMART IDENTITY",
+                centerHtml: `
+                    <div class="text-xl sm:text-2xl font-extrabold text-white tracking-wide">مجموعة النخبة القابضة</div>
+                    <div class="text-xs sm:text-sm text-gold font-semibold mt-0.5">إدارة المبيعات وتطوير الأعمال • B2B</div>
+                `,
+                bottomLeft: `<i class="fa-solid fa-building-shield text-gold"></i><span>هوية موحدة لفريق العمل بالكامل</span>`,
+                title: "كروت NFC للشركات والمؤسسات وفرق المبيعات",
+                desc: "جهّز فريقك بالكامل بكروت ذكية موحدة تحمل شعار شركتك وملف الشركة التعريفي، مع إمكانية تحديث بيانات الموظفين بسهولة تامة.",
+                bullets: [
+                    "خصومات خاصة لطلبات الشركات والكميات",
+                    "إمكانية ربط الكارت بكتالوج الشركة أو الموقع الرسمي مباشرة",
+                    "تصميم مخصص بالكامل بألوان وهوية مؤسستك"
+                ]
+            },
+            google: {
+                brandTop: "WAVY REVIEWS",
+                edition: "GOOGLE 5-STAR TAP CARD",
+                centerHtml: `
+                    <div class="flex items-center gap-2 text-amber-400 text-lg mb-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="text-lg sm:text-xl font-extrabold text-white">قيّم تجربتك معنا على Google</div>
+                `,
+                bottomLeft: `<i class="fa-brands fa-google text-gold"></i><span>لمسة واحدة تفتح صفحة التقييم مباشرة</span>`,
+                title: "كارت وستاند Google Reviews لزيادة تقييمات 5 نجوم",
+                desc: "الحل السحري للمطاعم، الكافيهات، العيادات، والمعارض. بدلاً من أن يبحث العميل عن مكانك، يلمس الكارت بهاتفه ليضع تقييم 5 نجوم في 3 ثوانٍ فقط.",
+                bullets: [
+                    "يرفع ترتيب نشاطك التجاري في نتائج بحث خرائط جوجل",
+                    "مزود بتقنية NFC + رمز QR كود مطبوع بدقة عالية",
+                    "يعمل مدى الحياة بدون أي اشتراكات شهرية"
+                ]
+            }
+        };
+
+        function switchNfcPreview(mode) {
+            const data = NFC_MODES[mode];
+            if (!data) return;
+
+            document.querySelectorAll('.nfc-tab-btn').forEach(btn => {
+                btn.className = "nfc-tab-btn px-6 py-3 rounded-xl font-bold text-sm transition bg-cardDark text-gray-300 border border-white/10 hover:border-gold/40";
+            });
+            const activeBtn = document.getElementById(`nfc-tab-${mode}`);
+            activeBtn.className = "nfc-tab-btn px-6 py-3 rounded-xl font-bold text-sm transition bg-gold-gradient text-obsidian shadow-lg shadow-gold/20";
+
+            document.getElementById('card-brand-top').textContent = data.brandTop;
+            document.getElementById('card-edition-tag').textContent = data.edition;
+            document.getElementById('card-center-content').innerHTML = data.centerHtml;
+            document.getElementById('card-bottom-left').innerHTML = data.bottomLeft;
+
+            document.getElementById('nfc-detail-title').textContent = data.title;
+            document.getElementById('nfc-detail-desc').textContent = data.desc;
+            document.getElementById('nfc-detail-list').innerHTML = data.bullets.map(b => `
+                <li class="flex items-center gap-3">
+                    <i class="fa-solid fa-circle-check text-gold"></i>
+                    <span>${b}</span>
+                </li>
+            `).join('');
+        }
+
+        function tiltNfcCard(e) {
+            const card = document.getElementById('interactive-nfc-card');
+            const rect = card.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            const centerX = rect.width / 2;
+            const centerY = rect.height / 2;
+            const rotateX = ((y - centerY) / centerY) * -10;
+            const rotateY = ((x - centerX) / centerX) * 10;
+            card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+        }
+
+        function resetNfcCard() {
+            const card = document.getElementById('interactive-nfc-card');
+            card.style.transform = `rotateX(0deg) rotateY(0deg)`;
+        }
+
+        // Non-blocking Custom Toast Notification
+        function showToast(message, isError = false) {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            toast.className = `toast-enter pointer-events-auto px-4 py-3 rounded-xl shadow-2xl border text-xs sm:text-sm font-bold flex items-center gap-2.5 ${
+                isError
+                ? 'bg-red-950/95 border-red-500/50 text-red-200'
+                : 'bg-obsidian/95 border-gold/50 text-white'
+            }`;
+            toast.innerHTML = `
+                <i class="fa-solid ${isError ? 'fa-circle-exclamation text-red-400' : 'fa-circle-check text-gold'}"></i>
+                <span>${message}</span>
+            `;
+            container.appendChild(toast);
+            setTimeout(() => {
+                toast.remove();
+            }, 3400);
+        }
+
+        // Initialize Store on Load
+        window.addEventListener('DOMContentLoaded', () => {
+            renderProducts('all');
+            saveAndRenderCart();
+        });
+    </script>
+</body>
+</html>
